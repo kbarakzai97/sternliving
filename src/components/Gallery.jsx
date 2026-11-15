@@ -9,7 +9,7 @@ import bedroomImg from '../assets/home_bedroom.webp'
 import bathImg from '../assets/home_bath.webp'
 import room1Img from '../assets/room1.webp'
 import room2Img from '../assets/room2.webp'
-import tourVideo from '../assets/VIDEO-2026-11-08-11-29-23.mp4'
+import tourVideo from '../assets/537ef075-6cc6-467f-a2dd-786e74a34d44.mov'
 import './Gallery.css'
 
 const features = [
