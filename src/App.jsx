@@ -1,5 +1,6 @@
 import { useEffect } from 'react'
 import TopBar from './components/TopBar'
+import SeasonalBanner from './components/SeasonalBanner'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import Stats from './components/Stats'
@@ -22,6 +23,7 @@ function HomePage() {
   return (
     <>
       <TopBar />
+      <SeasonalBanner />
       <Hero
         header={<Navbar />}
         image={withBase('/hero-activity-1920.webp')}

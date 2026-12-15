@@ -22,6 +22,10 @@ const features = [
 
 const slides = [
   {
+    src: christmasImg,
+    alt: 'Living area with a decorated Christmas tree, wrapped gifts, and a stairlift by the staircase',
+  },
+  {
     type: 'video',
     src: tourVideo,
     alt: 'Video tour of one of our homes',
@@ -57,10 +61,6 @@ const slides = [
   {
     src: room2Img,
     alt: 'Dining area decorated with balloons and a table set for a resident birthday party',
-  },
-  {
-    src: christmasImg,
-    alt: 'Living area with a decorated Christmas tree, wrapped gifts, and a stairlift by the staircase',
   },
 ]
 
