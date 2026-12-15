@@ -9,6 +9,7 @@ import bedroomImg from '../assets/home_bedroom.webp'
 import bathImg from '../assets/home_bath.webp'
 import room1Img from '../assets/room1.webp'
 import room2Img from '../assets/room2.webp'
+import christmasImg from '../assets/home_christmas.webp'
 import tourVideo from '../assets/537ef075-6cc6-467f-a2dd-786e74a34d44.mov'
 import './Gallery.css'
 
@@ -56,6 +57,10 @@ const slides = [
   {
     src: room2Img,
     alt: 'Dining area decorated with balloons and a table set for a resident birthday party',
+  },
+  {
+    src: christmasImg,
+    alt: 'Living area with a decorated Christmas tree, wrapped gifts, and a stairlift by the staircase',
   },
 ]
 

@@ -1,5 +1,5 @@
-import cardsImg from '../assets/imag2.webp'
-import gardeningImg from '../assets/image1.webp'
+import storyImg from '../assets/about-garden.webp'
+import philosophyImg from '../assets/about-companionship.webp'
 import CheckIcon from './CheckIcon'
 import './About.css'
 
@@ -21,9 +21,9 @@ function About() {
       <div className="about__story">
         <img
           loading="lazy"
-          src={cardsImg}
+          src={storyImg}
           className="about__image"
-          alt="Senior couple playing cards together"
+          alt="Caregiver pushing a senior woman in a wheelchair across a sunny lawn"
         />
 
         <div className="about__text">
@@ -79,9 +79,9 @@ function About() {
         </div>
         <img
           loading="lazy"
-          src={gardeningImg}
+          src={philosophyImg}
           className="about__image about__image--philosophy"
-          alt="Senior couple tending to houseplants together"
+          alt="Caregiver holding hands with a laughing senior woman in an armchair"
         />
       </div>
     </section>

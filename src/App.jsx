@@ -24,9 +24,9 @@ function HomePage() {
       <TopBar />
       <Hero
         header={<Navbar />}
-        image={withBase('/hero-1920.webp')}
-        imageSrcSet={`${withBase('/hero-768.webp')} 768w, ${withBase('/hero-1280.webp')} 1280w, ${withBase('/hero-1920.webp')} 1920w`}
-        imageAlt="Caregiver chatting with residents in a bright, homey living room"
+        image={withBase('/hero-activity-1920.webp')}
+        imageSrcSet={`${withBase('/hero-activity-768.webp')} 768w, ${withBase('/hero-activity-1280.webp')} 1280w, ${withBase('/hero-activity-1920.webp')} 1920w`}
+        imageAlt="Smiling caregiver helping two residents with a coloring activity at the table"
         heading="Trusted Care & Support for Your Loved Ones"
         subtext="Personalized assisted living in a warm, home-like setting, where every resident is known by name."
         ctaLabel="Call Now"

@@ -1,8 +1,8 @@
-import philosophyImg from '../assets/team-philosophy.webp'
+import philosophyImg from '../assets/team-philosophy-hands.webp'
 import rebeccaImg from '../assets/rebecca.webp'
 import CheckIcon from '../components/CheckIcon'
-import paintingImg from '../assets/team-painting.webp'
-import diningImg from '../assets/team-dining.webp'
+import knittingImg from '../assets/team-knitting.webp'
+import albumImg from '../assets/team-photo-album.webp'
 import './OurTeam.css'
 
 const credentials = [
@@ -107,7 +107,7 @@ function OurTeam() {
             loading="lazy"
             src={philosophyImg}
             className="philosophy__image"
-            alt="Caregiver walking hand in hand with a smiling senior woman in a garden"
+            alt="Close-up of two older women holding hands"
           />
         </div>
         <div className="philosophy__text">
@@ -127,9 +127,9 @@ function OurTeam() {
         <div className="team-info__row">
           <img
             loading="lazy"
-            src={paintingImg}
+            src={knittingImg}
             className="team-info__image"
-            alt="Senior woman embracing a senior man as he paints"
+            alt="Caregiver knitting and chatting with two smiling residents"
           />
           <div className="team-info__text">
             <h2 className="team-info__heading">A Small Team With a Big Heart</h2>
@@ -153,9 +153,9 @@ function OurTeam() {
         <div className="team-info__row team-info__row--reverse">
           <img
             loading="lazy"
-            src={diningImg}
+            src={albumImg}
             className="team-info__image"
-            alt="Caregiver sharing a laugh with residents at the breakfast table"
+            alt="Caregiver laughing with a senior man as they look through a photo album"
           />
           <div className="team-info__text">
             <h2 className="team-info__heading">
