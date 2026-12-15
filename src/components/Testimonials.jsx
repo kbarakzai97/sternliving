@@ -3,6 +3,36 @@ import './Testimonials.css'
 
 const reviews = [
   {
+    title: 'They Treat Residents Like Family',
+    quote: [
+      'Highly recommend! We have been extremely impressed with this assisted living home. The home is beautiful, the staff is kind and compassionate, and they truly treat the residents like family. They provide excellent care and go above and beyond to make everyone feel comfortable and valued. We couldn’t have asked for a better place for our grandmother, and we have complete peace of mind knowing she is so well cared for.',
+    ],
+    initials: 'B.O',
+  },
+  {
+    title: 'Compassionate Dementia Care',
+    quote: [
+      'Stern Life has been such a valuable resource for my family in caring for our loved one with dementia. Becca and her team have demonstrated such compassion and flexibility as we have navigated this very difficult chapter. The staff treat my family member like one of their own family members. Their experience is second to none, and I sincerely value their knowledge and communication. I could not have asked for better partners during this time. I am so thankful every day for each and every one of them.',
+      'Also, the house is immaculate. Everyone who visits has remarked to me how clean and peaceful the home is. I am able to rest easy at night because I know that my family member is safe and in good hands, and I know that if anything should arise, they will keep me in the loop.',
+      'I would highly recommend Stern Life to my family and friends.',
+    ],
+    initials: 'A.P',
+  },
+  {
+    title: 'A Dramatic Improvement',
+    quote: [
+      'I cannot say enough wonderful things about this assisted living facility and the incredible staff who work there. From the moment my grandmother arrived, I saw a dramatic improvement in her health, happiness, and overall well-being. It clear that the staff truly care about my grandmother and go above and beyond to ensure she receives the highest quality care possible. The home itself is beautiful, warm, and welcoming, creating a comfortable environment that genuinely feels like home. It is clear that everyone who works at stern life is dedicated, compassionate, and exceptionally hardworking. Knowing my grandmother is safe, cared for, and treated with dignity has given our family tremendous peace of mind. We are beyond grateful for everything they have done for her. Thank you to Becky and her team!',
+    ],
+    initials: 'S.K',
+  },
+  {
+    title: 'Exceptional Care and Compassion',
+    quote: [
+      'I would like to sincerely thank Stern Life for the exceptional care and compassion they showed to my uncle. The staff were professional, attentive, and truly treated him with dignity and kindness. It gave our family great peace of mind knowing he was in such capable and caring hands.',
+    ],
+    initials: 'N.E',
+  },
+  {
     title: 'From a Grateful Family',
     quote: [
       'We are so grateful to the wonderful team at Stern Life. They take excellent care of our mother, meet all her needs with compassion, and understand her in a way that brings us peace.',
