@@ -2,7 +2,7 @@ import './Stats.css'
 
 const stats = [
   { value: '20+', label: 'Families Helped' },
-  { value: '4+', label: 'Years of Experience' },
+  { value: '7+', label: 'Years of Experience' },
   { value: '2', label: 'Locations' },
 ]
 
