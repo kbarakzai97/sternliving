@@ -4,25 +4,6 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="preload"
-      as="style"
-      href="https://fonts.googleapis.com/css2?family=Istok+Web:ital,wght@0,400;0,700;1,400;1,700&display=swap"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Istok+Web:ital,wght@0,400;0,700;1,400;1,700&display=swap"
-      rel="stylesheet"
-      media="print"
-      onload="this.media='all'"
-    />
-    <noscript>
-      <link
-        href="https://fonts.googleapis.com/css2?family=Istok+Web:ital,wght@0,400;0,700;1,400;1,700&display=swap"
-        rel="stylesheet"
-      />
-    </noscript>
     <script>
       // Scroll-reveal animations (src/scrollReveal.js). Set before first paint so content doesn't flash;
       // if the app never starts, show everything anyway after a few seconds.
@@ -31,18 +12,6 @@
         setTimeout(() => {
           if (!window.__revealReady) document.documentElement.classList.remove('reveal')
         }, 4000)
-      }
-    </script>
-    <script>
-      // The hero image is the LCP element on the home page; start fetching it before the JS bundle runs.
-      if (location.pathname === '%BASE_URL%') {
-        const l = document.createElement('link')
-        l.rel = 'preload'
-        l.as = 'image'
-        l.fetchPriority = 'high'
-        l.imageSrcset = '%BASE_URL%hero-activity-768.webp 768w, %BASE_URL%hero-activity-1280.webp 1280w, %BASE_URL%hero-activity-1920.webp 1920w'
-        l.imageSizes = '(max-width: 960px) 100vw, 50vw'
-        document.head.appendChild(l)
       }
     </script>
     <title>Stern Life</title>

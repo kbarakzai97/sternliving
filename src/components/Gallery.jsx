@@ -19,7 +19,7 @@ import room2Img from '../assets/room2.webp'
 import room2ImgSmall from '../assets/room2-800.webp'
 import christmasImg from '../assets/home_christmas.webp'
 import christmasImgSmall from '../assets/home_christmas-800.webp'
-import tourVideo from '../assets/537ef075-6cc6-467f-a2dd-786e74a34d44.mov'
+import tourVideo from '../assets/home-tour.mp4'
 import tourPoster from '../assets/home-tour-poster.webp'
 import './Gallery.css'
 
@@ -124,13 +124,13 @@ function Gallery() {
                   >
                     <video
                       ref={videoRef}
-                      // #t=0.1 makes iOS Safari show the first frame instead of a blank box.
-                      src={`${src}#t=0.1`}
+                      src={src}
                       poster={tourPoster}
                       className="gallery__image gallery__video"
                       controls={playing}
                       playsInline
-                      preload="metadata"
+                      // The video is large, so download nothing until the visitor presses play.
+                      preload="none"
                       aria-label={alt}
                       onPlay={() => setPlaying(true)}
                       onPause={() => setPlaying(false)}

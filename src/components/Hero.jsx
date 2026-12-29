@@ -5,6 +5,7 @@ function Hero({
   image,
   imageSrcSet,
   imageAlt,
+  imagePriority,
   eyebrow,
   heading,
   subtext,
@@ -44,7 +45,7 @@ function Hero({
           sizes="(max-width: 960px) 100vw, 50vw"
           width="1920"
           height="1280"
-          fetchPriority="high"
+          fetchPriority={imagePriority}
           className="hero__image"
           alt={imageAlt}
         />

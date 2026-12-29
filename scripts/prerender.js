@@ -9,7 +9,19 @@ const dist = resolve(root, 'dist')
 const ssrDir = resolve(root, 'dist-ssr')
 
 const { render, routes } = await import(pathToFileURL(resolve(ssrDir, 'entry-server.js')).href)
-const template = withCsp(await readFile(resolve(dist, 'index.html'), 'utf-8'))
+const template = withCsp(await optimizeLoading(await readFile(resolve(dist, 'index.html'), 'utf-8')))
+
+// The CSS is small (~7 kB compressed), so put it in the page: text can then appear without waiting for a
+// second request. The HTML is already complete, so the app's JS can wait behind the images and fonts.
+async function optimizeLoading(html) {
+  const link = html.match(/<link rel="stylesheet"[^>]*href="\/(assets\/[^"]+\.css)"[^>]*>/)
+  const script = '<script type="module"'
+  if (!link || !html.includes(script)) throw new Error('Built index.html has no stylesheet link or module script')
+  const css = await readFile(resolve(dist, link[1]), 'utf-8')
+  return html
+    .replace(link[0], () => `<style>${css}</style>`)
+    .replace(script, `${script} fetchpriority="low"`)
+}
 
 // Adds a Content-Security-Policy <meta> (GitHub Pages can't send the header). Inline scripts and
 // on* handlers are allowed by hash, computed from the built HTML so they can't go stale.
@@ -23,8 +35,8 @@ function withCsp(html) {
     "default-src 'self'",
     `script-src 'self' https://assets.calendly.com ${scripts.join(' ')}${handlers.length ? ` 'unsafe-hashes' ${handlers.join(' ')}` : ''}`,
     // 'unsafe-inline' covers React's style="" attributes (e.g. the gallery slide offset).
-    "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://assets.calendly.com",
-    "font-src 'self' https://fonts.gstatic.com",
+    "style-src 'self' 'unsafe-inline' https://assets.calendly.com",
+    "font-src 'self'",
     "img-src 'self' data: https://assets.calendly.com",
     // Google Maps embed, and the Calendly scheduling popup (src/calendly.js).
     'frame-src https://www.google.com https://maps.google.com https://calendly.com',
