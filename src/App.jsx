@@ -12,7 +12,6 @@ import OurPromise from './components/OurPromise'
 import Testimonials from './components/Testimonials'
 import Recognition from './components/Recognition'
 import VisitUs from './components/VisitUs'
-import JoinCommunity from './components/JoinCommunity'
 import Footer from './components/Footer'
 import pages from './routes'
 import { startScrollReveal } from './scrollReveal'
@@ -46,7 +45,6 @@ function HomePage() {
       <Testimonials />
       <Recognition />
       <VisitUs />
-      {/* <JoinCommunity /> */}
     </>
   )
 }

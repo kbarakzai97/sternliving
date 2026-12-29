@@ -1,5 +1,7 @@
 import storyImg from '../assets/about-garden.webp'
+import storyImgSmall from '../assets/about-garden-800.webp'
 import philosophyImg from '../assets/about-companionship.webp'
+import philosophyImgSmall from '../assets/about-companionship-800.webp'
 import CheckIcon from './CheckIcon'
 import './About.css'
 
@@ -22,6 +24,8 @@ function About() {
         <img
           loading="lazy"
           src={storyImg}
+          srcSet={`${storyImgSmall} 800w, ${storyImg} 1160w`}
+          sizes="(max-width: 900px) 100vw, 620px"
           className="about__image"
           alt="Caregiver pushing a senior woman in a wheelchair across a sunny lawn"
         />
@@ -80,6 +84,8 @@ function About() {
         <img
           loading="lazy"
           src={philosophyImg}
+          srcSet={`${philosophyImgSmall} 800w, ${philosophyImg} 1160w`}
+          sizes="(max-width: 900px) 100vw, 620px"
           className="about__image about__image--philosophy"
           alt="Caregiver holding hands with a laughing senior woman in an armchair"
         />

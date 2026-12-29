@@ -1,4 +1,5 @@
 import banner960 from '../assets/banner-holiday-960.webp'
+import banner1280 from '../assets/banner-holiday-1280.webp'
 import banner1920 from '../assets/banner-holiday-1920.webp'
 import banner2880 from '../assets/banner-holiday-2880.webp'
 import './SeasonalBanner.css'
@@ -12,7 +13,7 @@ function SeasonalBanner() {
     <section className="seasonal-banner" aria-label="Holiday greeting">
       <img
         src={banner1920}
-        srcSet={`${banner960} 960w, ${banner1920} 1920w, ${banner2880} 2880w`}
+        srcSet={`${banner960} 960w, ${banner1280} 1280w, ${banner1920} 1920w, ${banner2880} 2880w`}
         sizes="100vw"
         width="1920"
         height="739"

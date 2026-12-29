@@ -1,8 +1,12 @@
 import philosophyImg from '../assets/team-philosophy-hands.webp'
+import philosophyImgSmall from '../assets/team-philosophy-hands-800.webp'
 import rebeccaImg from '../assets/rebecca.webp'
+import rebeccaImgSmall from '../assets/rebecca-900.webp'
 import CheckIcon from '../components/CheckIcon'
 import knittingImg from '../assets/team-knitting.webp'
+import knittingImgSmall from '../assets/team-knitting-800.webp'
 import albumImg from '../assets/team-photo-album.webp'
+import albumImgSmall from '../assets/team-photo-album-800.webp'
 import './OurTeam.css'
 
 const credentials = [
@@ -49,6 +53,8 @@ function OurTeam() {
         <div className="leader__media">
           <img
             src={rebeccaImg}
+            srcSet={`${rebeccaImgSmall} 900w, ${rebeccaImg} 1200w`}
+            sizes="(max-width: 488px) calc(100vw - 48px), 440px"
             className="leader__photo"
             alt="Rebecca Yeboah, Assisted Living Manager at Stern Life"
           />
@@ -106,6 +112,8 @@ function OurTeam() {
           <img
             loading="lazy"
             src={philosophyImg}
+            srcSet={`${philosophyImgSmall} 800w, ${philosophyImg} 1160w`}
+            sizes="(max-width: 768px) 100vw, 620px"
             className="philosophy__image"
             alt="Close-up of two older women holding hands"
           />
@@ -128,6 +136,8 @@ function OurTeam() {
           <img
             loading="lazy"
             src={knittingImg}
+            srcSet={`${knittingImgSmall} 800w, ${knittingImg} 1160w`}
+            sizes="(max-width: 768px) 100vw, 470px"
             className="team-info__image"
             alt="Caregiver knitting and chatting with two smiling residents"
           />
@@ -154,6 +164,8 @@ function OurTeam() {
           <img
             loading="lazy"
             src={albumImg}
+            srcSet={`${albumImgSmall} 800w, ${albumImg} 1160w`}
+            sizes="(max-width: 768px) 100vw, 470px"
             className="team-info__image"
             alt="Caregiver laughing with a senior man as they look through a photo album"
           />
