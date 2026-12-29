@@ -8,7 +8,7 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const dist = resolve(root, 'dist')
 const ssrDir = resolve(root, 'dist-ssr')
 
-const { render, routes } = await import(pathToFileURL(resolve(ssrDir, 'entry-server.js')).href)
+const { headTags, pageUrl, render, routes } = await import(pathToFileURL(resolve(ssrDir, 'entry-server.js')).href)
 const template = withCsp(await optimizeLoading(await readFile(resolve(dist, 'index.html'), 'utf-8')))
 
 // The CSS is small (~7 kB compressed), so put it in the page: text can then appear without waiting for a
@@ -50,11 +50,21 @@ function withCsp(html) {
 }
 
 for (const route of routes) {
-  const html = template.replace('<div id="root"></div>', `<div id="root">${render(route)}</div>`)
+  const html = template
+    .replace(/<title>.*?<\/title>/, () => headTags(route))
+    .replace('<div id="root"></div>', () => `<div id="root">${render(route)}</div>`)
   const file = resolve(dist, `.${route}`, 'index.html')
   await mkdir(dirname(file), { recursive: true })
   await writeFile(file, html)
   console.log(`prerendered ${route}`)
 }
+
+// Lists every page for search engines; public/robots.txt points to it.
+const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${routes.map((route) => `  <url><loc>${pageUrl(route)}</loc></url>`).join('\n')}
+</urlset>
+`
+await writeFile(resolve(dist, 'sitemap.xml'), sitemap)
 
 await rm(ssrDir, { recursive: true, force: true })

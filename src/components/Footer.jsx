@@ -5,10 +5,10 @@ import './Footer.css'
 const links = [
   { label: 'Home', href: '/' },
   { label: 'About Us', href: '/#about' },
-  { label: 'Our Team', href: '/our-team' },
-  { label: 'Services', href: '/services' },
-  { label: 'FAQ', href: '/faq' },
-  { label: 'Contact Us', href: '/contact' },
+  { label: 'Our Team', href: '/our-team/' },
+  { label: 'Services', href: '/services/' },
+  { label: 'FAQ', href: '/faq/' },
+  { label: 'Contact Us', href: '/contact/' },
   { label: 'Why Choose Us', href: '/#why-us' },
   { label: 'Our Promise', href: '/#promise' },
 ]
@@ -50,7 +50,7 @@ function Footer() {
           <ul>
             {services.map((service) => (
               <li key={service}>
-                <a href={withBase('/services')}>{service}</a>
+                <a href={withBase('/services/')}>{service}</a>
               </li>
             ))}
           </ul>
@@ -79,7 +79,7 @@ function Footer() {
       <p className="footer__bottom">
         © {new Date().getFullYear()} Stern Life Assisted Living. All rights
         reserved. <span aria-hidden="true">·</span>{' '}
-        <a href={withBase('/privacy-policy')}>Privacy Policy</a>
+        <a href={withBase('/privacy-policy/')}>Privacy Policy</a>
       </p>
     </footer>
   )

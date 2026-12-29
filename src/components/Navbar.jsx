@@ -20,13 +20,13 @@ function Navbar() {
           <a href={withBase('/#about')}>About</a>
           <div className="navbar__menu">
             <div className="navbar__menu-list">
-              <a href={withBase('/our-team')}>Our Team</a>
-              <a href={withBase('/faq')}>FAQ</a>
+              <a href={withBase('/our-team/')}>Our Team</a>
+              <a href={withBase('/faq/')}>FAQ</a>
             </div>
           </div>
         </div>
-        <a href={withBase('/services')}>Services</a>
-        <a href={withBase('/contact')}>Contact Us</a>
+        <a href={withBase('/services/')}>Services</a>
+        <a href={withBase('/contact/')}>Contact Us</a>
       </nav>
     </header>
   )
