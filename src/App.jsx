@@ -58,7 +58,8 @@ function App({ path = window.location.pathname.slice(import.meta.env.BASE_URL.le
 
   useEffect(() => {
     if (window.location.hash) {
-      document.querySelector(window.location.hash)?.scrollIntoView()
+      // Not querySelector: it throws on hashes that aren't valid selectors (e.g. "#/x"), which blanks the page.
+      document.getElementById(window.location.hash.slice(1))?.scrollIntoView()
     }
   }, [])
 
