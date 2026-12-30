@@ -13,10 +13,10 @@ import Testimonials from './components/Testimonials'
 import Recognition from './components/Recognition'
 import VisitUs from './components/VisitUs'
 import Footer from './components/Footer'
+import homePhotos from './homePhotos'
 import pages from './routes'
 import { startScrollReveal } from './scrollReveal'
 import { CALENDLY_URL, openCalendly } from './calendly'
-import { withBase } from './url'
 
 function HomePage() {
   return (
@@ -25,9 +25,7 @@ function HomePage() {
       <SeasonalBanner />
       <Hero
         header={<Navbar />}
-        image={withBase('/hero-activity-1920.webp')}
-        imageSrcSet={`${withBase('/hero-activity-768.webp')} 768w, ${withBase('/hero-activity-1280.webp')} 1280w, ${withBase('/hero-activity-1920.webp')} 1920w`}
-        imageAlt="Smiling caregiver helping two residents with a coloring activity at the table"
+        slides={homePhotos}
         heading="Trusted Care & Support for Your Loved Ones"
         subtext="Personalized assisted living in a warm, home-like setting, where every resident is known by name."
         ctaLabel="Call Now"
